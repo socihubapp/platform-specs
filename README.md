@@ -5,8 +5,8 @@ Video and file upload limits for social and messaging platforms, taken only from
 Maintained by [SociHUB](https://socihub.app), a set of browser-based video and image tools. The same data powers the [social media video specs guide](https://socihub.app/en/guides/social-media-video-specs).
 
 ## What’s inside
-- `data/limits.csv` and `data/limits.json`: one row per rule, 61 rules for 7 platforms: instagram (11), tiktok (8), youtube (9), x (25), whatsapp (6), discord (1), gmail (1).
-- Every row has `source_url` (the official page it comes from) and `checked` (the day that page was last opened). 12 official pages, checked between 2026-11-23 and 2026-12-05.
+- `data/limits.csv` and `data/limits.json`: one row per rule, 62 rules for 7 platforms: instagram (11), tiktok (8), youtube (9), x (25), whatsapp (6), discord (2), gmail (1).
+- Every row has `source_url` (the official page it comes from) and `checked` (the day that page was last opened). 13 official pages, checked between 2026-11-23 and 2026-12-08.
 - If a platform’s own page doesn’t state a value, there is no row. Gaps are not filled with estimates.
 
 ## Fields
@@ -21,7 +21,7 @@ Maintained by [SociHUB](https://socihub.app), a set of browser-based video and i
 | `allowed` | Allowed or recommended values (codec, chroma, container). JSON: array; CSV: values joined with a vertical bar. |
 | `unit` | Unit: px, p, fps, Mbps, MB, GB, s, min, h, kHz. Empty for ratios and value lists. |
 | `kind` | `limit` enforced by the platform · `recommend` the platform’s recommendation · `info` informational. |
-| `account` | Account type the rule is specific to (`free`, `premium`). Empty means every account. |
+| `account` | Account type the rule is specific to (`free`, `premium`, `nitro`). Empty means every account. |
 | `exclusive` | `true` when the bound itself is not allowed (strictly under or over it). Empty otherwise. |
 | `source_url` | The official page the value comes from. |
 | `checked` | The day the source page was last opened (YYYY-MM-DD). |

@@ -5,8 +5,8 @@ Sosyal medya ve mesajlaşma platformlarının video ve dosya yükleme sınırlar
 Tarayıcıda çalışan video ve görsel araçları sunan [SociHUB](https://socihub.app) tarafından tutulur. Aynı veri [sosyal medya video ölçüleri rehberinde](https://socihub.app/tr/rehberler/sosyal-medya-video-olculeri) kullanılır.
 
 ## İçinde ne var
-- `data/limits.csv` ve `data/limits.json`: kural başına bir satır; 7 platform için 61 kural: instagram (11), tiktok (8), youtube (9), x (25), whatsapp (6), discord (1), gmail (1).
-- Her satırda `source_url` (değerin alındığı resmî sayfa) ve `checked` (o sayfanın son açıldığı gün) vardır. 12 resmî sayfa, 2026-11-23 ile 2026-12-05 arasında kontrol edildi.
+- `data/limits.csv` ve `data/limits.json`: kural başına bir satır; 7 platform için 62 kural: instagram (11), tiktok (8), youtube (9), x (25), whatsapp (6), discord (2), gmail (1).
+- Her satırda `source_url` (değerin alındığı resmî sayfa) ve `checked` (o sayfanın son açıldığı gün) vardır. 13 resmî sayfa, 2026-11-23 ile 2026-12-08 arasında kontrol edildi.
 - Platformun kendi sayfasında yazmayan değer için satır yoktur. Boşluklar tahminle doldurulmaz.
 
 ## Alanlar
@@ -21,7 +21,7 @@ Tarayıcıda çalışan video ve görsel araçları sunan [SociHUB](https://soci
 | `allowed` | İzin verilen ya da önerilen değerler (kodek, renk örnekleme, kap). JSON’da dizi, CSV’de dikey çizgiyle ayrılmış. |
 | `unit` | Birim: px, p, fps, Mbps, MB, GB, s, min, h, kHz. Oran ve değer listelerinde boş. |
 | `kind` | `limit` platform uygular · `recommend` platformun önerisi · `info` bilgi. |
-| `account` | Kuralın özgü olduğu hesap türü (`free`, `premium`). Boşsa bütün hesaplar. |
+| `account` | Kuralın özgü olduğu hesap türü (`free`, `premium`, `nitro`). Boşsa bütün hesaplar. |
 | `exclusive` | Sınırın kendisi dahil değilse `true` (tam altında ya da üstünde). Değilse boş. |
 | `source_url` | Değerin alındığı resmî sayfa. |
 | `checked` | Kaynak sayfanın son açıldığı gün (YYYY-AA-GG). |
