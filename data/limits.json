@@ -947,7 +947,22 @@
         "account": "free",
         "exclusive": null,
         "source_url": "https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ",
-        "checked": "2026-11-23"
+        "checked": "2026-12-08"
+    },
+    {
+        "platform": "discord",
+        "target": "discord",
+        "scope": "app",
+        "rule": "size",
+        "min": null,
+        "max": 1,
+        "allowed": null,
+        "unit": "GB",
+        "kind": "limit",
+        "account": "nitro",
+        "exclusive": null,
+        "source_url": "https://discord.com/blog/nitros-biggest-year-yet-a-look-back-at-2026",
+        "checked": "2026-12-08"
     },
     {
         "platform": "gmail",
